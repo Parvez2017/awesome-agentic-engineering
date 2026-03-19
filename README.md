@@ -14,11 +14,11 @@ A curated collection of agent harnesses, frameworks, case studies, and resources
 
 ---
 
-## What is Harness Engineering?
+## What is Agentic Engineering?
 
-**Harness engineering** is the practice of building the constraints, tools, documentation, and feedback loops that make AI coding agents productive in production. The term was popularized by [OpenAI's February 2026 post](https://openai.com/index/harness-engineering/), but the concept exists across every major engineering organization deploying agents at scale.
+**Agentic engineering** is the practice of building the constraints, tools, documentation, and feedback loops that make AI coding agents productive in production. The term was popularized by [OpenAI's February 2026 post](https://openai.com/index/harness-engineering/), but the concept exists across every major engineering organization deploying agents at scale.
 
-A harness encompasses: **context engineering** (what the agent knows), **architectural constraints** (what the agent can and cannot do), **execution environments** (isolated devboxes, VMs), **feedback loops** (linting, CI, review), and **tooling** (curated MCP servers, APIs, file access).
+An Agentic Engineering Workflow encompasses: **context engineering** (what the agent knows), **architectural constraints** (what the agent can and cannot do), **execution environments** (isolated devboxes, VMs), **feedback loops** (linting, CI, review), and **tooling** (curated MCP servers, APIs, file access).
 
 > "The real magic is the infrastructure. The AI agent itself is almost a commodity." — Stripe Engineering
 
