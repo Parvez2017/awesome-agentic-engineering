@@ -253,6 +253,7 @@ When an agent struggles, the fix is never "try harder." Identify what capability
 - [Goose](https://github.com/block/goose) — Block's open-source coding agent (foundation of Stripe's Minions) `[OSS]`
 - [Jules](https://blog.google/technology/google-labs/jules-now-available/) — Google's async AI coding agent running in Cloud VMs `[Product]`
 - [Amazon Q Developer](https://aws.amazon.com/blogs/devops/accelerate-application-upgrades-with-amazon-q-developer-agent-for-code-transformation/) — Code transformation agents for large-scale migrations `[Product]`
+- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) — Open-source skill collection that plans coding-agent work first and verifies it with tests and formal checks. `[OSS]`
 - [Claude Code Docs](https://code.claude.com/docs/en/overview) — CLI agent documentation `[Docs]`
 
 ---
